@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Lucia 👋
 
-<!--
-**LuciaCleon/LuciaCleon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on cybersecurity.
 
-Here are some ideas to get you started:
+Currently studying for the CompTIA Security+ certification.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- Linux
+- Git
+- Networking basics
+
+## Projects
+- Password Strength Checker
+- Log Analyzer (coming soon)
+- Port Scanner (coming soon)
+
+## Goals
+- Entry level cybersecurity / SOC analyst role
+- Build strong security engineering skills
